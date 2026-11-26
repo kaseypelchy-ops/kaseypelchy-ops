@@ -16,7 +16,7 @@ I work in HubSpot support and Revenue Operations at **protocol80**, building on 
 
 I design around the operational requirement first: **business problem → process → data model → implementation → testing → measurement → improvement**. My experience spans the full lifecycle of internal applications and operational systems—from discovery and requirements to data pipelines, automation, reporting, deployment, and support.
 
-My newer work extends that engineering foundation into **CRM architecture, sales-process configuration, HubSpot onboarding, workflow troubleshooting, data quality, and cross-platform RevOps implementation**. I am also the founder of **Cwlwm Systems**, where I build and maintain independent websites and business applications for local businesses and community organizations.
+My newer work extends that engineering foundation into **CRM architecture, sales-process configuration, HubSpot onboarding, workflow troubleshooting, data quality, and cross-platform RevOps implementation**. I am also the founder of **Cwlwm Systems** (established August 2026), where I build and maintain independent websites and business applications for local businesses and community organizations.
 
 This account contains both **public technical showcases** (sanitized demonstrations of proprietary systems) and **working repositories** (applications and websites). The public showcases should not be mistaken for complete production source releases. Employer/client implementations may not be public.
 
@@ -84,7 +84,7 @@ Two distinct projects for a regional automotive-parts business:
 
 ## Cwlwm Systems — Independent Client Work
 
-Through my own business, **Cwlwm Systems**, I have developed websites and digital systems for **Olson & Tenglund, Port Petals, a church, the Port Allegany Lions Club, and a Masonic lodge**. These are Cwlwm Systems engagements, separate from my employment at protocol80 and Zito Media.
+Through my own business, **Cwlwm Systems** (founded August 2026), I have developed websites and digital systems for **Olson & Tenglund, Port Petals, a church, the Port Allegany Lions Club, and a Masonic lodge**. These are Cwlwm Systems engagements, separate from my employment at protocol80 and Zito Media.
 
 - **[Church website](https://github.com/kaseypelchy-ops/church-website):** Website development repository; project status and scope should be checked in the repository before treating proposed functionality as shipped.
 - **[Cwlwm Systems organization](https://github.com/cwlwmsystems):** Independent client and community work, including public-facing websites and operational applications.
