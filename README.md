@@ -1,6 +1,16 @@
-# Kasey Alexander Pelchy
+<div align="center">
 
-**Business Systems · Revenue Operations · HubSpot · Application Development · Automation · Data & Integrations**
+# Kasey Pelchy
+
+### Business Systems · HubSpot & Revenue Operations · Automation · Data & Integrations
+
+**Building practical systems that connect business processes, software, and reliable data.**
+
+[Interactive Portfolio](https://kaseys-portfolio.vercel.app) · [Engineering Projects](https://github.com/kaseypelchy-ops?tab=repositories) · [Cwlwm Systems](https://github.com/cwlwmsystems)
+
+</div>
+
+---
 
 I work in HubSpot support and Revenue Operations at **protocol80**, building on a background in marketing operations, technical operations, custom business software, integrations, databases, analytics, and production troubleshooting.
 
@@ -70,6 +80,27 @@ Two distinct projects for a regional automotive-parts business:
 
 ---
 
+## Featured work at a glance
+
+The projects below are selected to show both production-oriented business systems and public-safe architecture. Screenshots from showcase repositories are sanitized.
+
+| Field operations platform | AI quality & coaching |
+| --- | --- |
+| [![FieldOS dashboard](https://raw.githubusercontent.com/kaseypelchy-ops/fieldos-project-showcase/main/images/01_company_sales_dashboard.png)](https://github.com/kaseypelchy-ops/fieldos-project-showcase) | [![AI quality dashboard](https://raw.githubusercontent.com/kaseypelchy-ops/ai-call-quality-platform-showcase/main/images/01_qa_overview.png)](https://github.com/kaseypelchy-ops/ai-call-quality-platform-showcase) |
+| **[FieldOS](https://github.com/kaseypelchy-ops/fieldos-project-showcase)** — mobile field-sales workflows, scheduling, operational reporting | **[AI Call Quality](https://github.com/kaseypelchy-ops/ai-call-quality-platform-showcase)** — QA evaluation, coaching workflows, deterministic scoring |
+
+### From business requirement to working system
+
+```mermaid
+flowchart LR
+    A["Business requirement"] --> B["Process & ownership"]
+    B --> C["Data model & system design"]
+    C --> D["CRM / application / integration"]
+    D --> E["Test & validate"]
+    E --> F["Measure & improve"]
+    F -.-> A
+```
+
 ## Selected engineering showcases
 
 - **[FieldOS](https://github.com/kaseypelchy-ops/fieldos-project-showcase)** — field sales, territory activity, scheduling, offline workflows, and operational reporting.
@@ -79,6 +110,10 @@ Two distinct projects for a regional automotive-parts business:
 - **[Fiber Service Area Mapping](https://github.com/kaseypelchy-ops/fiber-service-area-mapping-showcase)** — location matching, spatial ETL, and normalized geographic records.
 
 **Portfolio:** [Interactive case studies](https://kaseys-portfolio.vercel.app) · [Source](https://github.com/kaseypelchy-ops/portfolio)
+
+### Suggested pinned repositories
+
+For a balanced six-repository profile selection: [Portfolio](https://github.com/kaseypelchy-ops/portfolio) · [FieldOS](https://github.com/kaseypelchy-ops/fieldos-project-showcase) · [Market Recovery](https://github.com/kaseypelchy-ops/market-recovery-platform-showcase) · [AI Call Quality](https://github.com/kaseypelchy-ops/ai-call-quality-platform-showcase) · [Olson & Tenglund Storefront](https://github.com/kaseypelchy-ops/olson-tenglund) · [SEO/AEO Search Intelligence](https://github.com/kaseypelchy-ops/seo-aeo-content-platform-showcase). Pinning is a GitHub account setting and is not automatically changed by this README.
 
 ---
 *Public showcases are sanitized technical representations. Client work and private production systems are not published here.*
